@@ -20,7 +20,7 @@
 <a target="_blank" href="https://app.koyeb.com/deploy?type=git&repository=github.com/BinBashBanana/deploy-buttons&branch=main&name=deploy-buttons"><img alt="Deploy to Koyeb" src="https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg"></a>
 <a target="_blank" href="https://render.com/deploy?repo=https://github.com/BinBashBanana/deploy-buttons"><img alt="Deploy to Render" src="https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg"></a>
 <a target="_blank" href="https://app.cyclic.sh/api/app/deploy/BinBashBanana/deploy-buttons"><img alt="Deploy to Cyclic" src="https://binbashbanana.github.io/deploy-buttons/buttons/remade/cyclic.svg"></a>
-<a target="_blank" href="https://console.cloud.statemesh.net/deploy?appname=starter-static&subpath=starter-static"><img alt="Deploy to StateMesh" src="https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg"></a>
+<a target="_blank" href="https://console.cloud.statemesh.net/deploy?appname=binbashbanana&repository=https://github.com/BinBashBanana/deploy-buttons/"><img alt="Deploy to StateMesh" src="https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg"></a>
 
 ### Markdown
 
@@ -38,7 +38,7 @@
 [![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/BinBashBanana/deploy-buttons&branch=main&name=deploy-buttons)
 [![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg)](https://render.com/deploy?repo=https://github.com/BinBashBanana/deploy-buttons)
 [![Deploy to Cyclic](https://binbashbanana.github.io/deploy-buttons/buttons/remade/cyclic.svg)](https://app.cyclic.sh/api/app/deploy/BinBashBanana/deploy-buttons)
-[![Deploy](https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg)](https://console.cloud.statemesh.net/deploy?appname=starter-static&subpath=starter-static)
+[![Deploy](https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg)](https://console.cloud.statemesh.net/deploy?appname=binbashbanana&repository=https://github.com/BinBashBanana/deploy-buttons/)
 
 ## Official
 
@@ -58,7 +58,7 @@
 <a target="_blank" href="https://app.koyeb.com/deploy?type=git&repository=github.com/BinBashBanana/deploy-buttons&branch=main&name=deploy-buttons"><img alt="Deploy to Koyeb" src="https://binbashbanana.github.io/deploy-buttons/buttons/official/koyeb.svg"></a>
 <a target="_blank" href="https://render.com/deploy?repo=https://github.com/BinBashBanana/deploy-buttons"><img alt="Deploy to Render" src="https://binbashbanana.github.io/deploy-buttons/buttons/official/render.svg"></a>
 <a target="_blank" href="https://app.cyclic.sh/api/app/deploy/BinBashBanana/deploy-buttons"><img alt="Deploy to Cyclic" src="https://binbashbanana.github.io/deploy-buttons/buttons/official/cyclic.svg"></a>
-<a target="_blank" href="https://console.cloud.statemesh.net/deploy?appname=starter-static&subpath=starter-static"><img alt="Deploy to StateMesh" src="https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg"></a>
+<a target="_blank" href="https://console.cloud.statemesh.net/deploy?appname=binbashbanana&repository=https://github.com/BinBashBanana/deploy-buttons/"><img alt="Deploy to StateMesh" src="https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg"></a>
 
 ### Markdown
 
@@ -76,7 +76,7 @@
 [![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/official/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/BinBashBanana/deploy-buttons&branch=main&name=deploy-buttons)
 [![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/official/render.svg)](https://render.com/deploy?repo=https://github.com/BinBashBanana/deploy-buttons)
 [![Deploy to Cyclic](https://binbashbanana.github.io/deploy-buttons/buttons/official/cyclic.svg)](https://app.cyclic.sh/api/app/deploy/BinBashBanana/deploy-buttons)
-[![Deploy](https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg)](https://console.cloud.statemesh.net/deploy?appname=starter-static&subpath=starter-static)
+[![Deploy](https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg)](https://console.cloud.statemesh.net/deploy?appname=binbashbanana&repository=https://github.com/BinBashBanana/deploy-buttons/)
 
 ## Deploy URL Format
 
